@@ -1,0 +1,1543 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- Primary Meta Tags -->
+  <title>Geo Digital — Professional Video Editing, Graphics & 3D Portfolio</title>
+  <meta name="description" content="Geo Digital provides premium video editing, graphics design, reels, logo creation, banners, and professional 3D animation services. View our latest portfolio." />
+  <meta name="keywords" content="video editing, graphic design, portfolio, reels editing, banner design, 3D animation, logo design, content creation, geo digital" />
+  <meta name="author" content="Geo Digital" />
+
+  <!-- Open Graph (Facebook / Instagram / WhatsApp Preview) -->
+  <meta property="og:title" content="Geo Digital — Creative Portfolio" />
+  <meta property="og:description" content="Professional Video Editing, Graphics, 3D, Reels, Banners & Logo Designs — Explore our work." />
+  <meta property="og:image" content="YOUR-THUMBNAIL-IMAGE.jpg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://yourwebsite.com" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Geo Digital — Creative Portfolio" />
+  <meta name="twitter:description" content="Professional Video Editing, Graphics & 3D Portfolio." />
+  <meta name="twitter:image" content="YOUR-THUMBNAIL-IMAGE.jpg" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png" />
+
+  <!-- Main Styles (Your CSS already inside <style>) -->
+
+
+
+  <style>
+    :root{
+      --bg:#f4f7f9;
+      --card:#ffffff;
+      --primary:#00a884;
+      --muted:#64748b;
+      --dark:#0f172a;
+      --radius:14px;
+      --gap:20px;
+      --max-width:1200px;
+    }
+
+    /* Reset + base */
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background:var(--bg);
+      color:var(--dark);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.5;
+      padding-top: 90px;
+
+    }
+    a{color:inherit;text-decoration:none}
+    img{display:block;max-width:100%;height:auto}
+
+    /* Container */
+    .container{max-width:var(--max-width);margin:0 auto;padding:28px}
+
+    /* Header / Navbar */
+
+    /* LOGO IMAGE */
+.site-logo{
+  width:100px;
+  height:100px;
+  object-fit:contain;
+}
+   
+    .nav-row{max-width:var(--max-width);
+    margin:0 auto;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:2px 20px;gap:12px}
+
+    .brand{display:flex;
+    align-items:center;
+    gap:12px}
+
+nav {
+    margin-left: auto;
+}
+
+
+
+    /*.logo-box{width:40px;height:40px;
+    background:var(--primary);
+    color:white;
+    border-radius:8px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-weight:700}*/
+
+    .brand .title{font-weight:700;
+    font-size:18px}
+    nav{
+    position: relative;
+    margin-left: auto;
+}
+@media (max-width:600px){
+  .site-logo{
+    width:36px;
+    height:36px;
+  }
+}
+
+    nav ul{display:flex;gap:26px;align-items:center;list-style:none;margin:0;padding:0}
+    nav ul li a{color:var(--dark);font-weight:600;padding:8px 10px;border-radius:8px}
+    nav ul li a.active{background:var(--primary);color:#ffffff}
+    .contact-btn{background:var(--primary);color:rgb(255, 255, 255);padding:10px 16px;border-radius:10px;font-weight:700}
+    .menu-btn{display:none;font-size:28px;background:none;border:none;cursor:pointer}
+
+    header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 9999;
+    background: #3694ff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+    /* Hero (small) */
+    .hero{padding:40px 24px 0}
+    .hero .heading{font-size:28px;margin:18px 0 8px}
+    .hero p{color:var(--muted);margin:0 0 18px}
+
+    /* Tabs area */
+    .tabs-wrap{
+    background:var(--card);
+    border-radius:18px;
+    padding:20px 14px;   /* LEFT-RIGHT padding added */
+}
+
+   .tabs {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    align-items: center;
+
+    width: 100%;
+    padding: 0 10px 6px;
+    box-sizing: border-box;
+    overflow: visible; /* FIX */
+}
+
+    /* FIX: Portfolio tabs cutting on mobile */
+
+    .tab-btn{background:#e6eef0;border-radius:10px;padding:10px 16px;border:none;font-weight:700;cursor:pointer;transition:all .18s ease;white-space:nowrap}
+    .tab-btn:hover{transform:translateY(-2px)}
+    .tab-btn.active{background:var(--primary);color:#fff;box-shadow:0 6px 18px rgba(0,168,132,0.14)}
+    .tabs-area{margin-top:18px;padding-top:6px}
+
+    /* Slider wrapper */
+    .slider-wrapper{width:100%;overflow:hidden}
+    .slider-container{width:100%;overflow:hidden;display:none;align-items:center;gap:12px}
+    .slider-container.active {
+      display: flex;
+    }
+    .slider-track{
+      display:flex;
+      gap:var(--gap);
+      transition:transform .45s cubic-bezier(.2,.9,.3,1);
+      width:max-content;
+      will-change:transform;
+    }
+
+    /* make anchor target visible under the fixed header */
+#portfolio {
+  scroll-margin-top: 100px; /* adjust 90–120px अगर header की height अलग हो */
+}
+
+
+    /* Portfolio card */
+    .portfolio-card{
+      flex:0 0 280px;
+      background:var(--card);
+      border-radius:12px;
+      overflow:hidden;
+      box-shadow:0 8px 18px rgba(15,23,42,0.04);
+      border:1px solid rgba(15,23,42,0.04);
+      display:flex;
+      flex-direction:column;
+    }
+    .portfolio-card img{width:100%;height:200px;object-fit:cover;transition: transform 0.4s ease;}
+    .portfolio-meta{padding:14px;text-align:center;font-weight:700}
+
+    /* Desktop hover zoom effect */
+@media (hover: hover) and (pointer: fine) {
+  .portfolio-card:hover img {
+    transform: scale(1.1);
+  }
+
+  .portfolio-card:hover {
+    box-shadow: 0 14px 30px rgba(15,23,42,0.18);
+  }
+}
+/* Desktop hover zoom effect phone */
+
+@media (hover: none) {
+  .portfolio-card:active img {
+    transform: scale(1.05);
+  }
+}
+/* Desktop hover zoom effect */
+
+    /* Slider controls */
+    .slider-controls{display:flex;align-items:center;gap:10px}
+    .slider-btn{background:var(--primary);color:white;border:none;border-radius:50%;width:44px;height:44px;cursor:pointer;box-shadow:0 6px 16px rgba(0,168,132,0.12);font-size:18px}
+    .slider-controls .spacer{width:12px}
+
+   /* WhatsApp floating ICON */
+.whatsapp-icon{
+  position: fixed;
+  right: 22px;
+  bottom: 125px;
+  /*width: 56px;
+  height: 56px;
+  background: #fefefe;*/
+  border-radius: 70%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 30px rgba(37,211,102,0.35);
+  z-index: 1400;
+  transition: transform .2s ease;
+}
+
+.whatsapp-icon img{
+  width: 70px;
+  height: 70px;
+}
+
+.whatsapp-icon:hover{
+  transform: scale(1.1);
+}
+
+   
+ html {
+  scroll-behavior: smooth;
+}
+  /* WhatsApp floating */
+
+    /* TEAM SECTION */
+    .team-section{margin:48px auto;padding:18px 0;text-align:center}
+    .team-title{font-size:26px;font-weight:700;margin-bottom:6px}
+    .team-sub{color:var(--muted);margin-bottom:24px}
+    .team-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+    .team-card{
+      background:var(--card);
+      padding:18px;
+      border-radius:14px;
+      box-shadow:0 8px 22px rgba(15,23,42,0.06);
+      border:1px solid rgba(15,23,42,0.05);
+      transition:transform .25s ease, box-shadow .25s ease;
+    }
+    .team-card:hover{transform:translateY(-6px);box-shadow:0 14px 28px rgba(15,23,42,0.10)}
+    .team-card img{width:120px;height:120px;object-fit:cover;border-radius:50%;margin:0 auto 14px}
+    .team-card h3{margin:6px 0 4px;font-size:20px}
+    .team-card .role{color:var(--primary);font-weight:600;margin-bottom:8px}
+    .team-card .bio{color:var(--muted);font-size:14px}
+
+    /* SOCIAL ICONS */
+    .team-social{display:flex;justify-content:center;gap:12px;margin-top:12px}
+    .team-social a{
+      width:40px;height:40px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;
+      background:var(--primary);color:#fff;text-decoration:none;transition:transform .18s ease,box-shadow .18s ease;
+      box-shadow:0 6px 16px rgba(0,168,132,0.12);
+    }
+    .team-social a svg{width:18px;height:18px;display:block;fill:currentColor}
+    .team-social a:hover{transform:translateY(-4px);box-shadow:0 14px 28px rgba(0,168,132,0.12)}
+
+    /* Responsive */
+    @media (max-width: 1024px){
+      .portfolio-card{flex:0 0 240px}
+      .portfolio-card img{height:180px}
+    }
+    @media (max-width: 820px){
+      nav ul{display:none}
+      .menu-btn{display:block}
+      .contact-btn{display:none}
+      .portfolio-card{flex:0 0 210px}
+      .portfolio-card img{height:160px}
+      .nav-row{padding:12px 16px}
+    }
+    @media (max-width:520px){
+      .portfolio-card{flex:0 0 180px}
+      .portfolio-card img{height:140px}
+      .tabs{justify-content:flex-start}
+      .container{padding:18px}
+    }
+
+    /* small accessibility tweaks */
+    button:focus, a:focus{outline:3px solid rgba(0,168,132,0.12);outline-offset:3px}
+
+    .side-menu{
+  position: fixed;
+  top: 0;
+  right: -80%;
+  width: 80%;
+  height: 100%;
+  background: #fff;
+  box-shadow: -2px 0 10px rgba(0,0,0,0.1);
+  transition: 0.4s ease;
+  z-index: 9999;
+  padding: 20px;
+}
+
+.side-menu ul{
+  list-style: none;
+  margin-top: 60px;
+  padding: 0;
+}
+
+.side-menu ul li{
+  padding: 18px 0;
+  font-size: 18px;
+  border-bottom: 1px solid #eee;
+}
+
+.side-menu.show{
+  right: 0;
+}
+
+.close-menu{
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  font-size: 34px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+ /* company logo */
+
+.client-slider {
+  background: #fff;
+  padding: 10px 0;        /* 🔹 white section height (इसे मत बढ़ाना) */
+  overflow: hidden;
+  width: 100%;
+}
+
+.client-slider .slider-track {
+  display: flex;
+  width: calc(200%);
+  animation: scroll 16s linear infinite;
+}
+
+/* 🔹 LOGO BOX (यही box बड़ा होगा) */
+.client-slider .logo-item {
+  width: 220px;           /* ✅ box की width */
+  height: 140px;          /* ✅ box की height */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e0e0e0;    /* grey box */
+  border-radius: 0px;
+  margin: 0 2px;         /* boxes के बीच gap */
+  flex-shrink: 0;
+}
+
+/* 🔹 LOGO IMAGE */
+.client-slider .logo-item img {
+  max-height: 100px;       /* ✅ logo का size */
+  max-width: 160px;
+  opacity: 0.8;
+  transition: 0.3s;
+}
+
+.client-slider .logo-item:hover img {
+  opacity: 1;
+  transform: scale(1.1);
+}
+
+@keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* company logo */
+
+
+/* NEW FOOTER DESIGN */
+.footer {
+  background: #0c1222;
+  color: #d4d9e5;
+  padding: 60px 20px;
+  margin-top: 40px;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 40px;
+}
+
+.footer-column h3 {
+  color: #ffffff;
+  margin-bottom: 16px;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.footer-column p,
+.footer-column li,
+.footer-column a {
+  color: #d4d9e5;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-column ul li {
+  margin-bottom: 10px;
+}
+
+/* copyright ko uper niche karna  */
+
+.footer-bottom {
+  text-align: center;
+  padding-top: 28px;
+  padding-bottom: 120px;   /* ⬅ ise jyda karna नीचे खाली space बनेगा */
+  margin-top: 30px;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  color: #9aa2b5;
+  font-size: 14px;
+}
+
+.footer-social {
+  margin-top: -4px;   /* ⬅ ise km karna नीचे खाली space बनेगा */
+  display: flex;
+  gap: 14px;
+  justify-content: center;
+}
+/* copyright ko uper niche karna  */
+
+.footer-social a {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #1d2435;
+  border-radius: 50%;
+  color: white;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.footer-social a:hover {
+  background: var(--primary);
+}
+
+/* FIX: Logo & Text center alignment (desktop + mobile) */
+.footer-col.logo-col {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.footer-col.logo-col img {
+    margin-bottom: 20px;
+}
+
+#about{
+  scroll-margin-top: 100px;
+}
+
+
+
+/* ✔ MOBILE FIX — सब कुछ center में आएगा */
+@media (max-width: 600px) {
+  .footer-container {
+    text-align: center;
+  }
+
+  .footer-column {
+    text-align: center;
+  }
+
+  .footer-column ul {
+    padding: 0;
+  }
+
+  .footer-social {
+    justify-content: center;
+  }
+}
+
+/* ABOUT FOOTER READ MORE FIX */
+
+#about .about-text {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #d4d9e5;
+}
+
+#about .more-text {
+  display: none;
+}
+
+#about .read-more-btn {
+  display: inline-block;
+  margin-top: 6px;
+  color: var(--primary);
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+/* OPTIONAL: hover effect */
+#about .read-more-btn:hover {
+  text-decoration: underline;
+}
+
+/* ✔ END NEW FOOTER DESIGN */
+
+/* ✔ REVIEW */
+.reviews-section {
+  margin-top: 60px;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 25px;
+}
+
+/* slider */
+.reviews-slider-wrapper {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  padding: 10px 0;
+}
+
+.reviews-slider {
+  display: flex;
+  gap: 20px;
+  transition: transform 0.4s ease;
+}
+
+.review-card {
+  background: #fff;
+  padding: 24px;
+  border-radius: 18px;
+  box-shadow: 0 8px 30px rgba(15,23,42,0.08);
+  min-width: 280px;
+  max-width: 280px;
+}
+
+.review-text {
+  font-size: 16px;
+  margin-bottom: 12px;
+  line-height: 1.5;
+  color: #333;
+}
+
+.review-stars {
+  color: gold;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.review-author {
+  font-size: 16px;
+  font-weight: bold;
+  color: #111;
+}
+
+/* arrows */
+.review-prev,
+.review-next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 50%;
+  font-size: 22px;
+  cursor: pointer;
+  z-index: 10;
+}
+
+.review-prev { left: 10px; }
+.review-next { right: 10px; }
+
+/* mobile fix */
+@media (max-width: 480px) {
+  .review-card {
+    min-width: 240px;
+  }
+}
+/* ✔ REVIEW */
+
+/* BACK TO TOP BUTTON */
+#toTopBtn {
+  position: fixed;
+  bottom: 26px;
+  right: 26px;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: var(--primary);
+  color: #fff;
+  font-size: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  border: none;
+  outline: none;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.22);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  z-index: 9999;
+}
+
+#toTopBtn.show {
+  opacity: 1;
+  pointer-events: all;
+  transform: translateY(0);
+}
+
+#toTopBtn:hover {
+  transform: scale(1.1);
+}
+/* BACK TO TOP BUTTON */
+
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="nav-row">
+      <div class="brand">
+        <div class="brand">
+           <img src="icons/geo digital logo.png" class="site-logo">
+
+    <div class="brand-text">
+     
+  </div>
+</div>
+
+        <div>
+          <div class="title">Geo Digital</div>
+          <div style="font-size:12px;color:var(--muted)">Professional Services</div>
+        </div>
+      </div>
+
+      <nav>
+         <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#Blog">Blog</a></li>
+         </ul>
+      </nav>
+
+      <div style="display:flex;gap:12px;align-items:center">
+        <a href="https://wa.me/919050296725?text=Hello%20Geo%20Digital,%20I%20need%20your%20services" 
+   class="contact-btn" 
+   target="_blank">
+   Contact
+</a>
+
+        <button class="menu-btn" aria-label="Open menu">☰</button>
+      </div>
+    </div>
+
+    <!-- SIDE MENU -->
+<div id="sideMenu" class="side-menu">
+  <button id="closeMenu" class="close-menu">×</button>
+
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#portfolio">Portfolio</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#about">Blog</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</div>
+
+  </header>
+
+
+  <!-- HERO / INTRO -->
+  <main class="container">
+    <section class="hero">
+      <h1 class="heading">Grow your Business with Geo Digital</h1>
+      <p>We help your business grow with strategic marketing, branding and modern digital solutions.</p>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section id="portfolio">
+      <div class="tabs-wrap">
+        <div style="display:flex;justify-content:space-between;align-items:center">
+          <h2 style="margin:0">My Portfolio</h2>
+        </div>
+
+        <div style="height:16px"></div>
+
+        <!-- Tabs -->
+        <div class="tabs" role="tablist" aria-label="Portfolio categories">
+          <button class="tab-btn active" data-tab="video" role="tab" aria-selected="true">Video Editing</button>
+          <button class="tab-btn" data-tab="graphics" role="tab">Graphics</button>
+          <button class="tab-btn" data-tab="work3d" role="tab">3D Work</button>
+          <button class="tab-btn" data-tab="reels" role="tab">Reels</button>
+          <button class="tab-btn" data-tab="banners" role="tab">Banners</button>
+          <button class="tab-btn" data-tab="logos" role="tab">Logo Design</button>
+        </div>
+
+        <div class="tabs-area">
+          <!-- Slider Controls at top (optional) -->
+          <div style="display:flex;justify-content:flex-end;align-items:center;padding:6px 0">
+            <div class="slider-controls">
+              <button class="global-prev slider-btn" title="Previous" aria-label="Previous">‹</button>
+              <div class="spacer"></div>
+              <button class="global-next slider-btn" title="Next" aria-label="Next">›</button>
+            </div>
+          </div>
+
+          <!-- Slider wrappers -->
+          <div class="slider-wrapper">
+            <!-- Video -->
+            <div class="slider-container active" id="video" aria-hidden="false">
+              <div class="slider-track">
+                <div class="portfolio-card">
+                  <img loading="lazy" src="https://picsum.photos/id/1011/800/600" alt="Video 1">
+                  <div class="portfolio-meta">Video 1</div>
+                </div>
+                <div class="portfolio-card">
+                  <img loading="lazy" src="https://picsum.photos/id/1015/800/600" alt="Video 2">
+                  <div class="portfolio-meta">Video 2</div>
+                </div>
+                <div class="portfolio-card">
+                  <img loading="lazy" src="https://picsum.photos/id/1021/800/600" alt="Video 3">
+                  <div class="portfolio-meta">Video 3</div>
+                </div>
+                <div class="portfolio-card">
+                  <img loading="lazy" src="https://picsum.photos/id/1025/800/600" alt="Video 4">
+                  <div class="portfolio-meta">Video 4</div>
+                </div>
+                <div class="portfolio-card">
+                  <img loading="lazy" src="https://picsum.photos/id/1035/800/600" alt="Video 5">
+                  <div class="portfolio-meta">Video 5</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Graphics -->
+            <div class="slider-container" id="graphics" aria-hidden="true">
+              <div class="slider-track">
+                <div class="portfolio-card">
+                  <img loading="lazy" src="graphic work/01.jpg" alt="Poster 1">
+                  <div class="portfolio-meta">Poster 1</div>
+                </div>
+                <div class="portfolio-card">
+                  <img loading="lazy" src="graphic work/02.jpg" alt="Poster 2">
+                  <div class="portfolio-meta">Poster 2</div>
+                </div>
+                <div class="portfolio-card">
+                  <img loading="lazy" src="graphic work/03.jpg" alt="Poster 3">
+                  <div class="portfolio-meta">Poster 3</div>
+                </div>
+                <div class="portfolio-card">
+                  <img loading="lazy" src="graphic work/04.jpg" alt="Poster 4">
+                  <div class="portfolio-meta">Poster 4</div>
+                </div>
+                <div class="portfolio-card">
+                  <img loading="lazy" src="graphic work/05.jpg" alt="Poster 5">
+                  <div class="portfolio-meta">Poster 5</div>
+                </div>
+                <div class="portfolio-card">
+                  <img loading="lazy" src="graphic work/06.jpg" alt="Poster 6">
+                  <div class="portfolio-meta">Poster 6</div>
+                </div>
+                <div class="portfolio-card">
+                  <img loading="lazy" src="graphic work/07.jpg" alt="Poster 7">
+                  <div class="portfolio-meta">Poster 7</div>
+                </div>
+                <div class="portfolio-card">
+                  <img loading="lazy" src="graphic work/08.jpg" alt="Poster 8">
+                  <div class="portfolio-meta">Poster 8</div>
+                </div>
+                <div class="portfolio-card">
+                  <img loading="lazy" src="graphic work/09.jpg" alt="Poster 9">
+                  <div class="portfolio-meta">Poster 9</div>
+                </div>
+                <div class="portfolio-card">
+                  <img loading="lazy" src="graphic work/10.jpg" alt="Poster 10">
+                  <div class="portfolio-meta">Poster 10</div>
+                </div>
+                <div class="portfolio-card">
+                  <img loading="lazy" src="graphic work/11.jpg" alt="Poster 11">
+                  <div class="portfolio-meta">Poster 11</div>
+                </div>
+                <div class="portfolio-card">
+                  <img loading="lazy" src="graphic work/01.jpg" alt="Poster 12">
+                  <div class="portfolio-meta">Poster 12</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 3D Work -->
+            <div class="slider-container" id="work3d" aria-hidden="true">
+              <div class="slider-track">
+                <div class="portfolio-card">
+                  <img loading="lazy" src="https://picsum.photos/id/1060/800/600" alt="3D 1">
+                  <div class="portfolio-meta">3D Model 1</div>
+                </div>
+                <div class="portfolio-card">
+                  <img loading="lazy" src="https://picsum.photos/id/1063/800/600" alt="3D 2">
+                  <div class="portfolio-meta">3D Model 2</div>
+                </div>
+                <div class="portfolio-card">
+                  <img loading="lazy" src="https://picsum.photos/id/1065/800/600" alt="3D 3">
+                  <div class="portfolio-meta">3D Model 3</div>
+                </div>
+                <div class="portfolio-card">
+                  <img loading="lazy" src="https://picsum.photos/id/1068/800/600" alt="3D 4">
+                  <div class="portfolio-meta">3D Model 4</div>
+                </div>
+                <div class="portfolio-card">
+                  <img loading="lazy" src="https://picsum.photos/id/1070/800/600" alt="3D 5">
+                  <div class="portfolio-meta">3D Model 5</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Reels -->
+            <div class="slider-container" id="reels" aria-hidden="true">
+              <div class="slider-track">
+                <div class="portfolio-card">
+                  <img loading="lazy" src="reel work/09.jpg" alt="Reel 1">
+                  <div class="portfolio-meta">Reel Edit 1</div>
+                </div>
+                <div class="portfolio-card">
+                  <img loading="lazy" src="reel work/09.jpg" alt="Reel 2">
+                  <div class="portfolio-meta">Reel Edit 2</div>
+                </div>
+                <div class="portfolio-card">
+                  <img loading="lazy" src="reel work/09.jpg" alt="Reel 3">
+                  <div class="portfolio-meta">Reel Edit 3</div>
+                </div>
+                <div class="portfolio-card">
+                  <img loading="lazy" src="reel work/09.jpg" alt="Reel 4">
+                  <div class="portfolio-meta">Reel Edit 4</div>
+                </div>
+                <div class="portfolio-card">
+                  <img loading="lazy" src="reel work/09.jpg" alt="Reel 5">
+                  <div class="portfolio-meta">Reel Edit 5</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Banners -->
+            <div class="slider-container" id="banners" aria-hidden="true">
+              <div class="slider-track">
+                <div class="portfolio-card">
+                  <img loading="lazy" src="banner work/05.jpg" alt="Banner 1">
+                  <div class="portfolio-meta">Banner 1</div>
+                </div>
+                <div class="portfolio-card">
+                  <img loading="lazy" src="banner work/06.jpg" alt="Banner 2">
+                  <div class="portfolio-meta">Banner 2</div>
+                </div>
+                <div class="portfolio-card">
+                  <img loading="lazy" src="banner work/07.jpg" alt="Banner 3">
+                  <div class="portfolio-meta">Banner 3</div>
+                </div>
+                <div class="portfolio-card">
+                  <img loading="lazy" src="banner work/08.jpg" alt="Banner 4">
+                  <div class="portfolio-meta">Banner 4</div>
+                </div>
+                <div class="portfolio-card">
+                  <img loading="lazy" src="banner work/09.jpg" alt="Banner 5">
+                  <div class="portfolio-meta">Banner 5</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Logos -->
+            <div class="slider-container" id="logos" aria-hidden="true">
+              <div class="slider-track">
+                <div class="portfolio-card">
+                  <img loading="lazy" src="logo work/01.jpg" alt="Logo 1">
+                  <div class="portfolio-meta">Logo 1</div>
+                </div>
+                <div class="portfolio-card">
+                  <img loading="lazy" src="logo work/01.jpg" alt="Logo 2">
+                  <div class="portfolio-meta">Logo 2</div>
+                </div>
+                <div class="portfolio-card">
+                  <img loading="lazy" src="logo work/01.jpg" alt="Logo 3">
+                  <div class="portfolio-meta">Logo 3</div>
+                </div>
+                <div class="portfolio-card">
+                  <img loading="lazy" src="logo work/01.jpg" alt="Logo 4">
+                  <div class="portfolio-meta">Logo 4</div>
+                </div>
+                <div class="portfolio-card">
+                  <img loading="lazy" src="logo work/01.jpg" alt="Logo 5">
+                  <div class="portfolio-meta">Logo 5</div>
+                </div>
+              </div>
+            </div>
+
+          </div> <!-- slider-wrapper -->
+        </div> <!-- tabs-area -->
+      </div> <!-- tabs-wrap -->
+    </section>
+
+    <!-- TEAM SECTION -->
+    <section id="team" class="team-section container">
+      <h2 class="team-title">Our Team</h2>
+      <p class="team-sub">Meet the creative minds behind Geo Digital.</p>
+
+      <div class="team-grid">
+
+        <!-- Team Member 1 -->
+        <div class="team-card">
+          <img src="owner pic/sunny.jpeg" alt="Sunny Kasotiya">
+          <h3>Sunny Kasotiya</h3>
+          <p class="role">Founder &amp; Creative Director</p>
+          <p class="bio">Expert in branding, strategy and visual identity with 1+ years of experience.</p>
+          <div class="team-social">
+            <a href="#" aria-label="Sunny on Website" target="_blank">
+              <!-- globe SVG -->
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 .001 20.001A10 10 0 0 0 12 2zm6.93 7H16.9a15.36 15.36 0 0 0-1.02-3.02A8.03 8.03 0 0 1 18.93 9zM12 4.07c.9 1.41 1.57 3.17 1.92 4.93H10.08C10.43 7.24 11.1 5.48 12 4.07zM4.07 15A7.96 7.96 0 0 1 4.01 12c0-.3.02-.6.06-.89H8a13.43 13.43 0 0 0 .44 3.89A7.96 7.96 0 0 1 4.07 15zM8 11H4.07c.5-2.35 1.86-4.28 3.76-5.32A13.47 13.47 0 0 0 8 11zm8 2h3.93c-.5 2.35-1.86 4.28-3.76 5.32A13.47 13.47 0 0 0 16 13zM9.1 16.92A13.43 13.43 0 0 0 9.54 13h4.92c-.15 1.33-.44 2.61-.86 3.79A7.98 7.98 0 0 1 9.1 16.92z"/></svg>
+            </a>
+            <a href="#" aria-label="Sunny on Instagram" target="_blank">
+              <!-- instagram-like SVG -->
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm5 6.2A4.8 4.8 0 1 0 16.8 13 4.8 4.8 0 0 0 12 8.2zm6.5-2.7a1.2 1.2 0 1 1-1.2 1.2 1.2 1.2 0 0 1 1.2-1.2zM12 10.5A2.5 2.5 0 1 1 9.5 13 2.5 2.5 0 0 1 12 10.5z"/></svg>
+            </a>
+            <a href="#" aria-label="Sunny on Twitter" target="_blank">
+              <!-- twitter-like SVG -->
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 5.92c-.65.29-1.35.48-2.09.57a3.6 3.6 0 0 0 1.58-1.98 7.2 7.2 0 0 1-2.3.88A3.6 3.6 0 0 0 12.1 8v.45A10.2 10.2 0 0 1 3 4.9a3.6 3.6 0 0 0 1.11 4.8 3.5 3.5 0 0 1-1.63-.45v.05a3.6 3.6 0 0 0 2.89 3.52 3.6 3.6 0 0 1-1.62.06 3.6 3.6 0 0 0 3.36 2.5A7.22 7.22 0 0 1 2 19.54 10.2 10.2 0 0 0 8.3 21c6.05 0 9.36-5.01 9.36-9.36v-.43A6.7 6.7 0 0 0 22 5.92z"/></svg>
+            </a>
+            <a href="#" aria-label="Sunny on LinkedIn" target="_blank">
+              <!-- linkedin-like SVG -->
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.4c0-1.29-.02-2.95-1.8-2.95-1.8 0-2.08 1.41-2.08 2.86v5.49H9.19V9h3.42v1.56h.05c.48-.9 1.66-1.85 3.42-1.85 3.66 0 4.34 2.41 4.34 5.54v6.7zM5.34 7.43a2.07 2.07 0 1 1-.01-4.14 2.07 2.07 0 0 1 .01 4.14zM7.12 20.45H3.55V9h3.57v11.45z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Team Member 2 -->
+        <div class="team-card">
+          <img src="owner pic/vipin.jpeg" alt="Vipin Rajput">
+          <h3>Vipin Rajput</h3>
+          <p class="role">Senior Video Editor</p>
+          <p class="bio">Specializes in cinematic edits, ads and high-impact visual storytelling.</p>
+          <div class="team-social">
+            <a href="#" aria-label="Vipin on Instagram" target="_blank"><svg viewBox="0 0 24 24"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm5 6.2A4.8 4.8 0 1 0 16.8 13 4.8 4.8 0 0 0 12 8.2zm6.5-2.7a1.2 1.2 0 1 1-1.2 1.2 1.2 1.2 0 0 1 1.2-1.2zM12 10.5A2.5 2.5 0 1 1 9.5 13 2.5 2.5 0 0 1 12 10.5z"/></svg></a>
+            <a href="#" aria-label="Vipin on YouTube" target="_blank"><svg viewBox="0 0 24 24"><path d="M10 15l5.2-3L10 9v6zM21.8 8s-.2-1.4-.8-2c-.7-.8-1.5-.8-1.9-.9C16.5 5 12 5 12 5s-4.5 0-7.1.1c-.4 0-1.2.1-1.9.9-.6.6-.8 2-.8 2S2 9.7 2 11.5v1c0 1.8.2 3.5.2 3.5s.2 1.4.8 2c.7.8 1.7.8 2.2.9 1.6.1 6.8.1 6.8.1s4.5 0 7.1-.1c.4 0 1.2-.1 1.9-.9.6-.6.8-2 .8-2s.2-1.7.2-3.5v-1c0-1.8-.2-3.5-.2-3.5z"/></svg></a>
+            <a href="#" aria-label="Vipin on LinkedIn" target="_blank"><svg viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.4c0-1.29-.02-2.95-1.8-2.95-1.8 0-2.08 1.41-2.08 2.86v5.49H9.19V9h3.42v1.56h.05c.48-.9 1.66-1.85 3.42-1.85 3.66 0 4.34 2.41 4.34 5.54v6.7zM5.34 7.43a2.07 2.07 0 1 1-.01-4.14 2.07 2.07 0 0 1 .01 4.14zM7.12 20.45H3.55V9h3.57v11.45z"/></svg></a>
+          </div>
+        </div>
+
+        <!-- Team Member 3 -->
+        <div class="team-card">
+          <img src="https://picsum.photos/id/1012/400/400" alt="Aman Bana">
+          <h3>Aman Bana</h3>
+          <p class="role">SEO</p>
+          <p class="bio">Creates logos, posters, branding kits and modern digital artworks.</p>
+          <div class="team-social">
+            <a href="#" aria-label="Aman on Behance" target="_blank"><svg viewBox="0 0 24 24"><path d="M3 7h6v2H3V7zm0 4h8v2H3v-2zm0 4h10v2H3v-2zM20 7h-6v10h6a2 2 0 0 0 0-4h-2v-2h2a2 2 0 0 0 0-4z"/></svg></a>
+            <a href="#" aria-label="Aman on Instagram" target="_blank"><svg viewBox="0 0 24 24"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm5 6.2A4.8 4.8 0 1 0 16.8 13 4.8 4.8 0 0 0 12 8.2zm6.5-2.7a1.2 1.2 0 1 1-1.2 1.2 1.2 1.2 0 0 1 1.2-1.2zM12 10.5A2.5 2.5 0 1 1 9.5 13 2.5 2.5 0 0 1 12 10.5z"/></svg></a>
+            <a href="#" aria-label="Aman on LinkedIn" target="_blank"><svg viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.4c0-1.29-.02-2.95-1.8-2.95-1.8 0-2.08 1.41-2.08 2.86v5.49H9.19V9h3.42v1.56h.05c.48-.9 1.66-1.85 3.42-1.85 3.66 0 4.34 2.41 4.34 5.54v6.7zM5.34 7.43a2.07 2.07 0 1 1-.01-4.14 2.07 2.07 0 0 1 .01 4.14zM7.12 20.45H3.55V9h3.57v11.45z"/></svg></a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    
+
+  </main>
+
+  <!-- WhatsApp Floating whatsupp-->
+ <a href="https://wa.me/919050296725" class="whatsapp-icon" target="_blank">
+  <img src="icons/icon.png" alt="WhatsApp">
+</a>
+
+  <!-- REVIEW -->
+
+<section id="reviews" class="reviews-section">
+  <h2 class="section-title">Client Reviews</h2>
+
+  <div class="reviews-slider-wrapper">
+    <button class="review-prev">‹</button>
+    <button class="review-next">›</button>
+
+    <div class="reviews-slider">
+      <div class="review-card">
+        <p class="review-text">“Excellent digital marketing services! Their strategies helped us increase leads and online visibility within a short time.”</p>
+        <div class="review-stars">★★★★★</div>
+        <h3 class="review-author">— Arpit</h3>
+      </div>
+
+      <div class="review-card">
+        <p class="review-text">“A very professional and creative team. They understand business goals and deliver results-oriented digital marketing solutions.”</p>
+        <div class="review-stars">★★★★</div>
+        <h3 class="review-author">— Paridhi</h3>
+      </div>
+      <div class="review-card">
+        <p class="review-text">“Highly satisfied with their SEO and social media marketing services. Our brand presence has improved significantly”</p>
+        <div class="review-stars">★★★★</div>
+        <h3 class="review-author">— mohit</h3>
+      </div>
+      <div class="review-card">
+        <p class="review-text">“Great experience! Their team is responsive, skilled, and always ready with innovative marketing ideas.”</p>
+        <div class="review-stars">★★★★</div>
+        <h3 class="review-author">— Sara</h3>
+      </div>
+      <div class="review-card">
+        <p class="review-text">“Their understanding of digital trends and audience targeting is impressive. Truly a value-for-money service”</p>
+        <div class="review-stars">★★★★</div>
+        <h3 class="review-author">— priya</h3>
+      </div>
+      <div class="review-card">
+        <p class="review-text">“Reliable, creative, and result-driven digital marketing services. We highly recommend them for growing online businesses.”</p>
+        <div class="review-stars">★★★</div>
+        <h3 class="review-author">— pooja</h3>
+      </div>
+      <div class="review-card">
+        <p class="review-text">“Very professional and creative. Highly recommended!”</p>
+        <div class="review-stars">★★★★</div>
+        <h3 class="review-author">— rohit</h3>
+      </div>
+
+      <div class="review-card">
+        <p class="review-text">“Amazing experience, will work again for sure.”</p>
+        <div class="review-stars">★★★</div>
+        <h3 class="review-author">— Virat</h3>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- REVIEW -->
+
+  <!-- compny logos -->
+
+<section class="client-slider">
+  <div class="slider-track">
+
+    <div class="logo-item">
+      <img src="brand with work/001.png" alt="">
+    </div>
+
+    <div class="logo-item">
+      <img src="brand with work/002.png" alt="">
+    </div>
+
+    <div class="logo-item">
+      <img src="brand with work/003.png" alt="">
+    </div>
+
+    <div class="logo-item">
+      <img src="brand with work/004.png" alt="">
+    </div>
+
+    <div class="logo-item">
+      <img src="brand with work/005.png" alt="">
+    </div>
+
+    <!-- Duplicate for infinite loop -->
+
+   <div class="logo-item">
+      <img src="brand with work/001.png" alt="">
+    </div>
+
+    <div class="logo-item">
+      <img src="brand with work/002.png" alt="">
+    </div>
+
+    <div class="logo-item">
+      <img src="brand with work/003.png" alt="">
+    </div>
+
+    <div class="logo-item">
+      <img src="brand with work/004.png" alt="">
+    </div>
+
+    <div class="logo-item">
+      <img src="brand with work/005.png" alt="">
+    </div>
+    <!-- Duplicate for infinite loop -->
+
+    <div class="logo-item">
+      <img src="brand with work/001.png" alt="">
+    </div>
+
+    <div class="logo-item">
+      <img src="brand with work/002.png" alt="">
+    </div>
+
+    <div class="logo-item">
+      <img src="brand with work/003.png" alt="">
+    </div>
+
+    <div class="logo-item">
+      <img src="brand with work/004.png" alt="">
+    </div>
+
+    <div class="logo-item">
+      <img src="brand with work/005.png" alt="">
+    </div>
+
+  </div>
+</section>
+
+
+<!-- Scroll To Top Button -->
+<div id="toTopBtn">↑</div>
+
+
+ <!-- FOOTER SECTION -->
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Column 1 -->
+    <div class="footer-col logo-col">
+      <img src="icons/geo digital logo.png" 
+           class="footer-icon" alt="Gift Icon">
+      <p>
+        Sunny<br>
+        Eco-friendly talk Aman <br>
+        meet vipin for work
+      </p>
+    </div>
+
+    <!-- Column 2 -->
+    <div class="footer-col">
+      <h4>Services</h4>
+      <a href="#">video editing</a>
+      <a href="#">graphics </a>
+      <a href="#">3d work</a>
+      <a href="#">reels</a>
+    </div>
+
+    <!-- Column 3 -->
+    <div class="footer-col" id="about">
+      <h4>About Geo Digital</h4>
+      <p class="about-text">We are an innovative digital marketing agency that is motivated by strategy, innovation, and storytelling. Brands do not require to be online, but to make a difference in a rapidly changing digital world. We aim to assist companies to shine, reach their audience, and develop using the result-oriented digital marketing alongside the high-quality 3D animation and visual narration.<br><br>
+        <span class="more-text">
+           Our strategy is based on the principle of combining strong visuals with intelligent marketing. Whereas conventional online marketing is concerned with drive and reach, we go a notch higher by incorporating 3D animation, motion graphics, and 3D visuals that make campaigns attractive and effectively pass across brand messages in a creative and straightforward manner. We transform ideas into interactive digital engagements in the form of product explainers and brand films, social media animations, and ad creators.<br><br>
+           We have a team of digital marketers, designers, animators, and strategists who collaborate to achieve measurable outcomes. Our focus lies with the service of SEO, social media marketing, performance advertising, content marketing, branding, and 3D animation so that each and every campaign is evidence-based, visually stimulating, and business-oriented. Whether you are an established brand at scale or a startup focused on visibility, we develop the strategies that work in your favor.<br><br>
+           We also learn that it is vital to keep up with the competitive digital environment. That is why we persist in the investigation of the latest tendencies in 3D visualization, animation technology, digital advertisement platforms, and user behavior. This will enable us to provide solutions that are future-ready and will keep our clients on the curve.<br><br>
+           At the time when nobody wants to listen, remember, and trust it, we make brands visible, memorable, and trusted by intelligent digital marketing and the effective use of 3D animation.<br><br>
+        </span>
+      </p>
+      
+      <span class="read-more-btn">Read More</span>
+
+    </div>
+
+    <!-- Column 4 -->
+    <div class="footer-col">
+      <h4>Get in touch</h4>
+      <p>
+        jaipur<br>
+        jaipur, 302012, India.<br><br>
+        +91 90502 96725<br>
+        geodigital05@gmail.com
+      </p>
+    </div>
+
+  </div>
+
+  <hr class="footer-line">
+
+  <div class="footer-bottom">
+    <p> © Geo Digital — All Rights Reserved</p>
+
+    <div class="footer-social">
+      <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" alt="IG"></a>
+      <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733635.png" alt="FB"></a>
+      <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733614.png" alt="Twitter"></a>
+    </div>
+  </div>
+</footer>
+
+
+ <script>
+/* ================== SHORTCUT HELPERS ================== */
+const q = s => document.querySelector(s);
+const qAll = s => Array.from(document.querySelectorAll(s));
+
+/* MENU BUTTON DEFINE (IMPORTANT) */
+const menuBtn = q(".menu-btn");   // ← यह लाइन ज़रूरी है!
+
+/* =======================================================
+   SIDE MENU (LEFT SLIDE MENU)
+======================================================= */
+const sideMenu = q("#sideMenu");
+const closeMenu = q("#closeMenu");
+
+/* =======================================================
+   PORTFOLIO TABS + SLIDERS
+======================================================= */
+const tabButtons = qAll(".tab-btn");
+const sliders = qAll(".slider-container");
+
+const sliderState = new Map();
+
+function initSlider(slider) {
+  if (sliderState.has(slider)) return;
+
+  const track = slider.querySelector(".slider-track");
+  const cards = Array.from(slider.querySelectorAll(".portfolio-card"));
+  const gap =
+    parseInt(
+      getComputedStyle(document.documentElement).getPropertyValue("--gap")
+    ) || 20;
+  let index = 0,
+    intervalId = null,
+    isHovered = false,
+    dragging = false,
+    startX = 0,
+    currentTranslate = 0;
+
+  function cardWidth() {
+    return (cards[0] ? cards[0].offsetWidth : 0) + gap;
+  }
+
+  function update(animate = true) {
+    track.style.transition = animate ? "" : "none";
+    track.style.transform = `translateX(-${index * cardWidth()}px)`;
+
+    setTimeout(
+      () =>
+        (track.style.transition = "transform .45s cubic-bezier(.2,.9,.3,1)"),
+      20
+    );
+  }
+
+  function next() {
+  // infinite loop forward
+  index = (index + 1) % cards.length;
+  update();
+}
+
+function prev() {
+  // infinite loop backward
+  index = (index - 1 + cards.length) % cards.length;
+  update();
+}
+
+
+  function startAuto() {
+    stopAuto();
+    intervalId = setInterval(() => {
+      if (!slider.classList.contains("active")) return;
+      if (isHovered) return;
+      index = (index + 1) % cards.length;
+      update();
+    }, 3000);
+  }
+
+  function stopAuto() {
+    if (intervalId) clearInterval(intervalId);
+  }
+
+  slider.addEventListener("mouseenter", () => (isHovered = true));
+  slider.addEventListener("mouseleave", () => (isHovered = false));
+
+  // touch drag
+  track.addEventListener(
+    "touchstart",
+    e => {
+      dragging = true;
+      startX = e.touches[0].clientX;
+      currentTranslate = -index * cardWidth();
+      track.style.transition = "none";
+    },
+    { passive: true }
+  );
+
+  track.addEventListener(
+    "touchmove",
+    e => {
+      if (!dragging) return;
+      const dx = e.touches[0].clientX - startX;
+      track.style.transform = `translateX(${currentTranslate + dx}px)`;
+    },
+    { passive: true }
+  );
+
+  track.addEventListener("touchend", e => {
+    dragging = false;
+    track.style.transition = "";
+    const dx = e.changedTouches[0].clientX - startX;
+    const threshold = Math.min(80, cardWidth() / 3);
+
+    if (dx > threshold) prev();
+    else if (dx < -threshold) next();
+    else update();
+  });
+
+  window.addEventListener("resize", () => update(false));
+
+  sliderState.set(slider, {
+    next,
+    prev,
+    startAuto,
+    stopAuto,
+    update,
+    get index() {
+      return index;
+    },
+    set index(v) {
+      index = v;
+      update();
+    }
+  });
+
+  setTimeout(() => {
+    update(false);
+    startAuto();
+  }, 60);
+}
+
+sliders.forEach(s => initSlider(s));
+
+/* =======================================================
+   TABS FUNCTION
+======================================================= */
+function showTab(id) {
+  tabButtons.forEach(btn => {
+    const active = btn.dataset.tab === id;
+    btn.classList.toggle("active", active);
+    btn.setAttribute("aria-selected", active);
+  });
+
+  sliders.forEach(s => {
+    const active = s.id === id;
+    s.classList.toggle("active", active);
+    s.style.display = active ? "flex" : "none";
+
+    const st = sliderState.get(s);
+    if (!st) return;
+
+    if (active) {
+      st.index = 0;
+      st.update(false);
+      st.startAuto();
+    } else {
+      st.stopAuto();
+    }
+  });
+}
+
+tabButtons.forEach(btn =>
+  btn.addEventListener("click", () => showTab(btn.dataset.tab))
+);
+
+let block = false;
+function safeSlide(fn){
+  if(block) return;
+  block = true;
+  fn();
+  setTimeout(()=> block=false, 400);
+}
+
+
+/* =======================================================
+   GLOBAL NEXT / PREV
+======================================================= */
+const gPrev = q(".global-prev");
+const gNext = q(".global-next");
+
+gNext.addEventListener("click", () => {
+  const active = q(".slider-container.active");
+  const st = sliderState.get(active);
+  st && st.next();
+});
+
+gPrev.addEventListener("click", () => {
+  const active = q(".slider-container.active");
+  const st = sliderState.get(active);
+  st && st.prev();
+});
+
+/* =======================================================
+   KEYBOARD NAV
+======================================================= */
+document.addEventListener("keydown", e => {
+  if (e.key === "ArrowRight") gNext.click();
+  if (e.key === "ArrowLeft") gPrev.click();
+});
+
+/* =======================================================
+   PAGE LOAD
+======================================================= */
+window.addEventListener("load", () => {
+  sliders.forEach(s => {
+    const st = sliderState.get(s);
+    if (!s.classList.contains("active")) st.stopAuto();
+  });
+});
+
+// hide button menu button only 
+menuBtn.addEventListener("click", () => {
+  sideMenu.classList.add("show");
+  menuBtn.style.display = "none"; // hide button
+});
+
+closeMenu.addEventListener("click", () => {
+  sideMenu.classList.remove("show");
+  menuBtn.style.display = "block"; // show button again
+  menuBtn.textContent = "☰"; // reset icon
+});
+
+document.querySelectorAll("#sideMenu a").forEach(link => {
+  link.addEventListener("click", () => {
+    sideMenu.classList.remove("show");
+    menuBtn.style.display = "block";
+    menuBtn.textContent = "☰";
+  });
+});
+// hide button menu button only 
+
+// REVIEW
+const rSlider = document.querySelector(".reviews-slider");
+const rCards = document.querySelectorAll(".review-card");
+const prevR = document.querySelector(".review-prev");
+const nextR = document.querySelector(".review-next");
+
+let indexR = 0;
+let startX = 0;
+let currentTranslate = 0;
+let isDragging = false;
+
+// Update slider position
+function updateReviewSlider() {
+  currentTranslate = -indexR * 300;
+  rSlider.style.transform = `translateX(${currentTranslate}px)`;
+}
+
+// Buttons
+prevR.addEventListener("click", () => {
+  indexR = Math.max(0, indexR - 1);
+  updateReviewSlider();
+});
+
+nextR.addEventListener("click", () => {
+  indexR = Math.min(rCards.length - 1, indexR + 1);
+  updateReviewSlider();
+});
+
+// Touch start
+rSlider.addEventListener("touchstart", (e) => {
+  startX = e.touches[0].clientX;
+  isDragging = true;
+});
+
+// Touch move
+rSlider.addEventListener("touchmove", (e) => {
+  if (!isDragging) return;
+  const moveX = e.touches[0].clientX;
+  const diff = moveX - startX;
+
+  rSlider.style.transform = `translateX(${currentTranslate + diff}px)`;
+});
+
+// Touch end
+rSlider.addEventListener("touchend", (e) => {
+  isDragging = false;
+  const endX = e.changedTouches[0].clientX;
+  const diff = endX - startX;
+
+  // Swipe threshold
+  if (diff < -50) indexR = Math.min(rCards.length - 1, indexR + 1);
+  if (diff > 50) indexR = Math.max(0, indexR - 1);
+
+  updateReviewSlider();
+});
+    // doew to up button
+  const toTopBtn = document.getElementById("toTopBtn");
+
+  window.addEventListener("scroll", () => {
+    const midPoint = document.body.scrollHeight / 2;
+
+    if (window.scrollY > midPoint) {
+      toTopBtn.classList.add("show");
+    } else {
+      toTopBtn.classList.remove("show");
+    }
+  });
+
+  toTopBtn.addEventListener("click", () => {
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth"
+    });
+  });
+  // doew to up button
+/* ================== FOOTER ABOUT READ MORE ================== */
+document.addEventListener("DOMContentLoaded", () => {
+  const btn = document.querySelector("#about .read-more-btn");
+  const moreText = document.querySelector("#about .more-text");
+
+  if (!btn || !moreText) return;
+
+  btn.addEventListener("click", () => {
+    if (moreText.style.display === "inline") {
+      moreText.style.display = "none";
+      btn.innerText = "Read More";
+    } else {
+      moreText.style.display = "inline";
+      btn.innerText = "Read Less";
+    }
+  });
+});
+/* ================== END FOOTER ABOUT ================== */
+
+
+// REVIEW
+</script>
+
+</body>
+</html>
